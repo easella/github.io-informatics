@@ -4,7 +4,7 @@ body {font-family: system-ui, -apple-system, sans-serif;}
 .my-work {
   
 }
-
+nav{justify-content:center;}
 .work-card {
   border:3px solid black;
 }
